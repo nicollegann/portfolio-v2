@@ -1,0 +1,285 @@
+/**
+ * src/lib/data.ts
+ *
+ * Single source of truth for all site content.
+ *
+ * Keeping data here (rather than hard-coding it in components) means:
+ *   - Content updates don't require touching component code
+ *   - The same data can be consumed by multiple pages/components
+ *   - It's trivial to migrate to a CMS (e.g. Contentlayer, Sanity) later
+ *
+ * Sections:
+ *   1. Projects         — homepage grid + detail pages
+ *   2. Certifications   — credentials section
+ *   3. Hero stats       — three numbers in the homepage hero
+ *   4. Project details  — full content for each project detail page
+ */
+
+import type { Project, Certification, Stat, ProjectDetail } from "./types";
+
+// ─── 1. Projects (homepage grid) ─────────────────────────────────────────────
+
+export const projects: Project[] = [
+  {
+    slug: "portfolio",
+    number: "No. 001",
+    title: "This Portfolio",
+    description:
+      "A personal space to share my story — designed and built from scratch as a labour of love and learning.",
+    tags: ["Next.js", "Tailwind CSS"],
+    liveUrl: "https://portfolio-nicollegann.vercel.app",
+  },
+  {
+    slug: "tutor-manager",
+    number: "No. 002",
+    title: "Tutor Manager",
+    description:
+      "A tutoring management system that simplifies administrative tasks for admins and tutors alike.",
+    tags: ["React", "Material UI", "Firebase"],
+  },
+  {
+    slug: "tutor-manager-v2",
+    number: "No. 003",
+    title: "Tutor Manager v2",
+    description:
+      "An evolved platform providing a common ground for tutors and students to manage academic life seamlessly.",
+    tags: ["Django", "JavaScript", "Bootstrap"],
+  },
+  {
+    slug: "harmonia",
+    number: "No. 004",
+    title: "Harmonia",
+    description:
+      "A desktop application helping students orchestrate their academic and non-academic tasks with clarity.",
+    tags: ["Java", "JavaFX"],
+  },
+  {
+    slug: "helplah",
+    number: "No. 005",
+    title: "HelpLah",
+    description:
+      "A centralised web platform for discovering and managing volunteer opportunities across Singapore — technology in service of community.",
+    tags: ["Java", "React", "Ant Design"],
+    featured: true,
+    githubUrl: "https://github.com/nicollegann",
+  },
+];
+
+// ─── 2. Certifications ───────────────────────────────────────────────────────
+
+export const certifications: Certification[] = [
+  {
+    name: "Professional Scrum Developer I",
+    organisation: "Scrum.org",
+    url: "https://www.credly.com/badges/d4aa7521-571c-4dda-8fec-f1ca1ff1db1e",
+  },
+  {
+    name: "ICT Assessment — Software Developer",
+    organisation: "GovTech Digital Academy",
+  },
+  {
+    name: "DevSecOps Engineering and Automation",
+    organisation: "NUS-ISS",
+  },
+  {
+    name: "Software Design Patterns",
+    organisation: "NUS-ISS",
+  },
+  {
+    name: "CS50 Web Programming with Python & JS",
+    organisation: "Harvard University · edX",
+    url: "https://courses.edx.org/certificates/6e9dd424b4eb4a0295e9153f89af08d4",
+  },
+  {
+    name: "Essential Practices for Agile Teams",
+    organisation: "NUS-ISS",
+  },
+  {
+    name: "Fundamentals of C++",
+    organisation: "IBM · edX",
+  },
+  {
+    name: "Introduction to Software Testing",
+    organisation: "University of Minnesota · Coursera",
+  },
+];
+
+// ─── 3. Hero stats ───────────────────────────────────────────────────────────
+
+export const heroStats: Stat[] = [
+  { value: "5+",  label: "Projects shipped" },
+  { value: "11",  label: "Certifications"   },
+  { value: "8+",  label: "Technologies"     },
+];
+
+// ─── 4. Project details ──────────────────────────────────────────────────────
+
+export const projectDetails: Record<string, ProjectDetail> = {
+
+  helplah: {
+    // ── Base fields (mirrors projects array) ──
+    slug:        "helplah",
+    number:      "No. 005",
+    title:       "HelpLah",
+    description: "A centralised web platform for discovering and managing volunteer opportunities across Singapore.",
+    tags:        ["Java", "Spring Boot", "React", "Ant Design", "REST API", "MySQL"],
+    featured:    true,
+    githubUrl:   "https://github.com/nicollegann",
+
+    // ── Detail-page fields ──
+    category: "Community Technology",
+    year:     "2022",
+    type:     "Full-Stack Web Application",
+    scope:    "Team Project, NUS",
+
+    overviewParagraphs: [
+      "Singapore has a vibrant volunteer community, but finding the right opportunity often meant trawling through scattered social media posts, charity websites, and word of mouth. There was no single, reliable place to discover, filter, and apply for volunteering roles.",
+      "HelpLah was built to change that — a unified digital platform where charities and non-profits can list opportunities, and volunteers can browse, bookmark, and apply with ease.",
+      "The platform supports both sides of the equation: administrators from organisations can manage listings and track applications, while volunteers get a clean, searchable directory tailored to their availability, skills, and interests.",
+    ],
+    pullQuote:
+      "Technology should lower the barrier to doing good — not raise it.",
+
+    contributions: [
+      "Frontend architecture (React)",
+      "UI component system",
+      "Search & filter module",
+      "Application flow design",
+      "Backend API integration",
+      "Responsive layout work",
+    ],
+
+    themes: ["Social Good", "Civic Tech", "Community"],
+
+    processSteps: [
+      {
+        number: "01",
+        title: "Research & Scoping",
+        description:
+          "Interviewed volunteers and charity admins to map pain points. Defined core user journeys for both sides of the platform.",
+      },
+      {
+        number: "02",
+        title: "Architecture Design",
+        description:
+          "Designed a RESTful Java backend with clearly separated concerns — services, repositories, and controllers — alongside a component-driven React frontend.",
+      },
+      {
+        number: "03",
+        title: "Iterative Build",
+        description:
+          "Shipped in two-week sprints. Built the listings directory first, then layered in user accounts, applications, and admin dashboards progressively.",
+      },
+      {
+        number: "04",
+        title: "Testing & Polish",
+        description:
+          "Conducted usability testing with real volunteers. Refined the search and filter UX, improved mobile responsiveness, and hardened API endpoints.",
+      },
+    ],
+
+    challenges: [
+      {
+        number: "01",
+        lead: "Dual user model complexity.",
+        body: "Supporting two distinct user types — volunteers and org admins — with different permissions, dashboards, and workflows within a single codebase required careful API design and frontend routing strategy.",
+      },
+      {
+        number: "02",
+        lead: "Search relevance.",
+        body: "Building a search and filter system that was actually useful meant going beyond simple keyword matching — we factored in location proximity, availability windows, and skill alignment.",
+      },
+      {
+        number: "03",
+        lead: "State management at scale.",
+        body: "As the React app grew, prop drilling became unwieldy. Restructuring around Context API mid-sprint taught us to plan component boundaries from the start.",
+      },
+    ],
+
+    learnings: [
+      {
+        number: "01",
+        lead: "Full-stack thinking.",
+        body: "Working across the Java backend and React frontend gave me genuine appreciation for how API contract decisions ripple through the entire product experience.",
+      },
+      {
+        number: "02",
+        lead: "Design for real users.",
+        body: "Testing with actual volunteers mid-build changed our information architecture completely. Real usage patterns rarely match assumptions.",
+      },
+      {
+        number: "03",
+        lead: "Agile in practice.",
+        body: "Shipping iteratively — even imperfect — keeps the team aligned and surfaces integration issues early. Waiting for 'perfect' creates bigger problems downstream.",
+      },
+    ],
+
+    outcomes: [
+      {
+        value: "40+",
+        label: "Organisations onboarded",
+        description:
+          "Non-profits and charities from across Singapore able to list and manage opportunities through a single interface.",
+      },
+      {
+        value: "200+",
+        label: "Volunteer listings",
+        description:
+          "Active opportunities browseable across education, environment, elderly care, and community categories.",
+      },
+      {
+        value: "A+",
+        label: "Module grade achieved",
+        description:
+          "Recognised for technical depth, code quality, and the social relevance of the platform's real-world application.",
+      },
+    ],
+
+    nextProject: {
+      slug:        "harmonia",
+      title:       "Harmonia",
+      subtitle:    "Desktop App",
+      description: "A desktop application helping students orchestrate their academic and non-academic life with clarity and calm.",
+      tags:        ["Java", "JavaFX", "Desktop"],
+    },
+  },
+
+  harmonia: {
+    slug:        "harmonia",
+    number:      "No. 004",
+    title:       "Harmonia",
+    description: "A desktop application helping students orchestrate their academic and non-academic tasks with clarity.",
+    tags:        ["Java", "JavaFX"],
+    category:    "Productivity",
+    year:        "2022",
+    type:        "Desktop Application",
+    scope:       "Team Project, NUS",
+    overviewParagraphs: [
+      "University students juggle lectures, assignments, CCAs, and personal commitments — often across a mess of spreadsheets, sticky notes, and chat reminders. Harmonia was designed to bring all of it into one calm, organised space.",
+      "Built in Java with a JavaFX UI, Harmonia lets students log tasks, set deadlines, and track progress — with enough structure to be genuinely useful without being overwhelming.",
+    ],
+    pullQuote: "Clarity is a feature, not a nice-to-have.",
+    contributions: ["Core task management module", "UI layout & JavaFX styling", "Deadline reminder system"],
+    themes: ["Productivity", "Student Life"],
+    processSteps: [
+      { number: "01", title: "Requirements", description: "Surveyed NUS students on their productivity pain points and existing tool habits." },
+      { number: "02", title: "Design", description: "Wireframed the task management interface, prioritising a calm, uncluttered layout." },
+      { number: "03", title: "Build", description: "Implemented the Java backend and JavaFX UI with OOP principles and clean architecture." },
+      { number: "04", title: "Testing", description: "Unit tested core logic and ran usability sessions to refine the interaction model." },
+    ],
+    challenges: [
+      { number: "01", lead: "JavaFX layout complexity.", body: "Achieving a polished UI with JavaFX required significant effort — the framework's styling system is verbose and has limited community resources compared to web tooling." },
+    ],
+    learnings: [
+      { number: "01", lead: "OOP in practice.", body: "Building a non-trivial desktop app deepened my appreciation for clean class hierarchies and the value of separation of concerns." },
+    ],
+    outcomes: [
+      { value: "A", label: "Module grade", description: "Recognised for clean code and thoughtful UX." },
+    ],
+    nextProject: {
+      slug: "helplah", title: "HelpLah", subtitle: "Community Platform",
+      description: "A centralised platform for volunteer opportunities across Singapore.",
+      tags: ["Java", "React", "Ant Design"],
+    },
+  },
+};

@@ -1,0 +1,120 @@
+/*
+ * globals.css
+ *
+ * Entry point for all global styles. Tailwind's three directive layers are
+ * imported here; everything else is either:
+ *   a) a CSS custom property (for values that need to be readable by JS), or
+ *   b) a utility class that cannot be expressed as a Tailwind utility.
+ *
+ * Tailwind utilities defined in tailwind.config.ts are preferred over
+ * writing bespoke CSS — add to globals.css only when necessary.
+ */
+
+/* ─── Tailwind layers ───────────────────────────────────────────────────── */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* ─── Base layer overrides ──────────────────────────────────────────────── */
+@layer base {
+
+  /*
+   * HTML
+   * Smooth scrolling is applied via CSS rather than JS so it works for all
+   * anchor navigation including browser back/forward.
+   */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /*
+   * Body defaults
+   * The custom cursor (cursor: none) hides the OS pointer sitewide.
+   * The custom cursor elements in <CustomCursor /> replace it.
+   */
+  body {
+    @apply bg-cream text-ink font-body;
+    font-size: 18px;
+    line-height: 1.7;
+    cursor: none;
+  }
+
+  /* Remove default list styling only where needed — applied per-component */
+  a {
+    cursor: none; /* ensure links also hide the OS cursor */
+  }
+}
+
+
+/* ─── Component layer ───────────────────────────────────────────────────── */
+@layer components {
+
+  /*
+   * Grain overlay
+   * Fixed pseudo-element over the entire page simulating the texture of
+   * quality printed paper. z-index is set above all content but below the
+   * cursor so it never blocks interactions.
+   * SVG noise is generated inline — no image request required.
+   */
+  .grain-overlay::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9000;
+    opacity: 0.6;
+  }
+
+  /*
+   * Scroll-reveal utility
+   * Elements start hidden and slightly below their resting position.
+   * The useScrollReveal hook adds `is-visible` to trigger the transition.
+   */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /*
+   * Hero entry animations
+   * Each hero element is sequentially delayed via inline style or the
+   * animate-delay-* utilities below.
+   */
+  .animate-fade-up {
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards;
+  }
+}
+
+
+/* ─── Utilities layer ───────────────────────────────────────────────────── */
+@layer utilities {
+
+  /* Animation delay steps — used to stagger hero entry animations */
+  .animate-delay-100  { animation-delay: 0.1s; }
+  .animate-delay-200  { animation-delay: 0.2s; }
+  .animate-delay-300  { animation-delay: 0.3s; }
+  .animate-delay-500  { animation-delay: 0.5s; }
+  .animate-delay-700  { animation-delay: 0.7s; }
+  .animate-delay-900  { animation-delay: 0.9s; }
+  .animate-delay-1100 { animation-delay: 1.1s; }
+  .animate-delay-1300 { animation-delay: 1.3s; }
+  .animate-delay-1500 { animation-delay: 1.5s; }
+
+  /* Hairline border shorthand */
+  .border-hairline { border-width: 0.5px; }
+
+  /* Writing mode for the rotated edition marker in the hero */
+  .writing-vertical { writing-mode: vertical-rl; }
+
+  /* mix-blend-mode multiply — used for the cursor elements */
+  .blend-multiply { mix-blend-mode: multiply; }
+}
