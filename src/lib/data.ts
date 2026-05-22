@@ -69,6 +69,26 @@ export const projects: Project[] = [
 
 export const certifications: Certification[] = [
   {
+    name: "Cloud Native Solutions",
+    organisation: "NUS-ISS",
+    url: "https://www.credential.net/e7edbf70-5968-462a-99fd-7cb1d6f7eb61#acc.g0j2bUC7"
+  },
+  {
+    name: "Platform Engineering",
+    organisation: "NUS-ISS",
+    url: "https://www.credential.net/386e20f0-e5d9-4c15-935e-a0fef3daedff#acc.BmME3qf4"
+  },
+  {
+    name: "Architecting Software Systems",
+    organisation: "NUS-ISS",
+    url: "https://www.credential.net/466458ab-2b5e-4f39-83f1-1b56240bbef6#acc.N72LCaWS"
+  },
+  {
+    name: "Graduate Certificate in Designing Modern Software Systems",
+    organisation: "NUS-ISS",
+    url: "https://www.credential.net/0aaffbc2-b537-4816-a99f-26f78f916cbc#acc.w6EJfnMA"
+  },
+  {
     name: "Professional Scrum Developer I",
     organisation: "Scrum.org",
     url: "https://www.credly.com/badges/d4aa7521-571c-4dda-8fec-f1ca1ff1db1e",
@@ -76,38 +96,39 @@ export const certifications: Certification[] = [
   {
     name: "ICT Assessment — Software Developer",
     organisation: "GovTech Digital Academy",
+    url: "https://drive.google.com/file/d/1M72L4gqboun70a-zF2jTU7EO-PycHtCP/view"
   },
   {
     name: "DevSecOps Engineering and Automation",
     organisation: "NUS-ISS",
+    url: "https://www.credential.net/541933c0-c0cb-40ea-8f03-8dd535847b6d#acc.EjBcY8So"
   },
   {
     name: "Software Design Patterns",
     organisation: "NUS-ISS",
+    url: "https://www.credential.net/088615f8-2ff7-4ccd-9fa0-1f921853557b#acc.5X014S93"
+  },
+  {
+    name: "Software Analysis & Design",
+    organisation: "NUS-ISS",
+    url: "https://www.credential.net/1c55d3e2-09ad-4d1d-96ac-0eebce1af565#acc.gp5tb8yJ"
+  },
+  {
+    name: "Essential Practices for Agile Teams",
+    organisation: "NUS-ISS",
+    url: "https://www.credential.net/77a78c09-a51a-4613-8b0f-7386a557d9dc#acc.RxCOAkUi"
   },
   {
     name: "CS50 Web Programming with Python & JS",
     organisation: "Harvard University · edX",
     url: "https://courses.edx.org/certificates/6e9dd424b4eb4a0295e9153f89af08d4",
-  },
-  {
-    name: "Essential Practices for Agile Teams",
-    organisation: "NUS-ISS",
-  },
-  {
-    name: "Fundamentals of C++",
-    organisation: "IBM · edX",
-  },
-  {
-    name: "Introduction to Software Testing",
-    organisation: "University of Minnesota · Coursera",
-  },
+  }
 ];
 
 // ─── 3. Hero stats ───────────────────────────────────────────────────────────
 
 export const heroStats: Stat[] = [
-  { value: "5+",  label: "Projects shipped" },
+  { value: "5+",  label: "Projects Developed" },
   { value: "11",  label: "Certifications"   },
   { value: "8+",  label: "Technologies"     },
 ];

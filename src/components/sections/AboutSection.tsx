@@ -18,8 +18,8 @@ const TECHNOLOGIES = [
 const INTERESTS = [
   "Software Engineering",
   "Cyber Security",
-  "Web Development",
-  "Community Tech",
+  "Cloud Technologies",
+  "AI",
 ];
 
 export default function AboutSection() {
@@ -78,6 +78,10 @@ export default function AboutSection() {
           I believe that great technology isn&apos;t just functional — it&apos;s
           thoughtful. I bring that perspective to every project, combining
           technical rigour with an eye for what actually matters to people.
+        </p>
+
+        <p className="reveal font-body text-[1.1rem] font-light text-ink-mid leading-[1.85] max-w-[54ch] mb-5">
+          My current interests include cloud technologies, cybersecurity and AI. 
         </p>
 
         {/* Ornamental divider */}

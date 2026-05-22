@@ -31,8 +31,7 @@ export default function CertificationsSection({
           <em className="font-normal italic text-ink-mid block">& Learning</em>
         </h2>
         <p className="font-body text-[1rem] font-light italic text-ink-light leading-[1.7]">
-          A commitment to continuous growth — from Scrum to security, Harvard
-          to GovTech.
+          A commitment to continuous growth — keeping up with the latest trends and technologies.
         </p>
       </div>
 

@@ -30,7 +30,7 @@ export default function HomePage() {
   return (
     <>
       {/* Fixed navigation — homepage variant shows anchor links */}
-      <NavBar variant="home" issueLabel="Vol. I — 2025" />
+      <NavBar variant="home" issueLabel="Vol. II — 2026" />
 
       <main>
         {/* ── Hero: full-viewport entry screen ── */}
@@ -56,7 +56,7 @@ export default function HomePage() {
         </ScrollRevealWrapper>
       </main>
 
-      <Footer rightLabel="Illustrations by @artzy.w · Designed with care" />
+      <Footer rightLabel="Co-built and Designed with Claude" />
     </>
   );
 }
