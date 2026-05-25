@@ -8,11 +8,15 @@
  * the actual contact links.
  */
 
+import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
+
 const CONTACT_LINKS = [
-  { label: "Send a Message", href: "mailto:hello@nicollegann.com" },
-  { label: "LinkedIn",       href: "https://www.linkedin.com/in/nicolle-gan/" },
-  { label: "GitHub",         href: "https://github.com/nicollegann"           },
+  { label: "Send a Message", href: "mailto:hello@nicollegann.com", icon: FaEnvelope },
+  { label: "LinkedIn",       href: "https://www.linkedin.com/in/nicolle-gan/", icon: FaLinkedin },
+  { label: "GitHub",         href: "https://github.com/nicollegann", icon: FaGithub },
 ] as const;
+
+type ContactLink = (typeof CONTACT_LINKS)[number];
 
 export default function ContactSection() {
   return (
@@ -30,7 +34,7 @@ export default function ContactSection() {
       </div>
 
       {/* ── Content (above the background word) ── */}
-      <div className="reveal relative z-10">
+      <div className="reveal relative z-10" data-reveal-delay="0">
         <h2 className="font-display text-[3.5rem] font-normal italic text-ink mb-2 leading-snug">
           Let&apos;s build
           <br />
@@ -44,14 +48,15 @@ export default function ContactSection() {
 
         {/* Contact link buttons */}
         <div className="flex justify-center gap-8">
-          {CONTACT_LINKS.map(({ label, href }) => (
+          {CONTACT_LINKS.map(({ label, href, icon: Icon }: ContactLink) => (
             <a
               key={label}
               href={href}
               target={href.startsWith("mailto") ? undefined : "_blank"}
               rel={href.startsWith("mailto") ? undefined : "noopener noreferrer"}
-              className="font-mono text-[0.65rem] tracking-widest3 uppercase text-ink no-underline px-8 py-3.5 border border-hairline border-ink transition-[background,color] duration-200 hover:bg-ink hover:text-warm-white"
+              className="inline-flex items-center justify-center gap-3 font-mono text-[0.65rem] tracking-widest3 uppercase text-ink no-underline px-8 py-3.5 border border-hairline border-ink transition-[background,color] duration-200 hover:bg-ink hover:text-warm-white"
             >
+              <Icon className="h-4 w-4" aria-hidden="true" />
               {label}
             </a>
           ))}

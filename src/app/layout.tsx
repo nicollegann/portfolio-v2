@@ -47,16 +47,16 @@ const dmMono = DM_Mono({
 export const metadata: Metadata = {
   title: {
     // Default title for pages that don't set their own
-    default:  "Nicolle Gan — Portfolio",
+    default:  "Nicolle — Portfolio",
     // Template used by child pages: "HelpLah — Nicolle Gan"
-    template: "%s — Nicolle Gan",
+    template: "%s — Nicolle",
   },
   description:
     "Computer Science graduate from NUS. Building things that matter at the intersection of software engineering and the human experience.",
   openGraph: {
     type:      "website",
     locale:    "en_SG",
-    siteName:  "Nicolle Gan Portfolio",
+    siteName:  "Nicolle - Portfolio",
   },
 };
 
@@ -73,6 +73,9 @@ export default function RootLayout({
       // Inject all three font CSS variables onto <html> so they cascade
       className={`${playfair.variable} ${cormorant.variable} ${dmMono.variable}`}
     >
+      <head>
+        <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+      </head>
       <body
         /*
          * grain-overlay — the class that powers the body::before grain texture

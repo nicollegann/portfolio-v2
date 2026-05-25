@@ -37,16 +37,21 @@ export function useScrollReveal(threshold = 0.1, staggerMs = 80) {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
 
-          // Find the index of this element to calculate its stagger delay
-          const index = targets.indexOf(entry.target as HTMLElement);
-          const delay = index >= 0 ? index * staggerMs : 0;
+          const target = entry.target as HTMLElement;
+
+          // A section can opt out of the global stagger by providing
+          // `data-reveal-delay="0"` or a custom delay in milliseconds.
+          const revealDelay = target.dataset.revealDelay;
+          const delay = revealDelay
+            ? Math.max(0, parseInt(revealDelay, 10))
+            : Math.max(0, targets.indexOf(target) * staggerMs);
 
           setTimeout(() => {
-            entry.target.classList.add("is-visible");
+            target.classList.add("is-visible");
           }, delay);
 
           // Once revealed, stop watching — the element stays visible
-          observer.unobserve(entry.target);
+          observer.unobserve(target);
         });
       },
       { threshold }

@@ -88,11 +88,11 @@ export default function CertificationsSection({
       </div>
 
       {/* ── Grouped certification cards ── */}
-      <div className="space-y-4">
+      <div className="reveal space-y-4">
         {certificationGroups.map(([organisation, group]) => (
           <details
             key={organisation}
-            className="reveal overflow-hidden rounded-[2rem] border border-border-light bg-surface text-ink transition-shadow duration-200 hover:shadow-[0_20px_70px_rgba(15,23,42,0.06)]"
+            className="overflow-hidden rounded-[2rem] border border-border-light bg-surface text-ink transition-shadow duration-200 hover:shadow-[0_20px_70px_rgba(15,23,42,0.06)]"
           >
             <summary className="flex items-center justify-between gap-4 px-6 py-5 font-mono text-[0.8rem] uppercase tracking-[0.2em] text-ink-light cursor-pointer list-none transition-colors duration-200 group-open:text-ink">
               <div>
