@@ -21,6 +21,7 @@ import ScrollRevealWrapper from "@/components/layout/ScrollRevealWrapper";
 import ProjectHero         from "@/components/sections/project/ProjectHero";
 import MarqueeBand         from "@/components/sections/project/MarqueeBand";
 import ProjectOverview     from "@/components/sections/project/ProjectOverview";
+import ProjectShowcase      from "@/components/sections/project/ProjectShowcase";
 import ProcessSection      from "@/components/sections/project/ProcessSection";
 import LearningsSection    from "@/components/sections/project/LearningsSection";
 import OutcomesSection     from "@/components/sections/project/OutcomesSection";
@@ -86,20 +87,23 @@ export default function ProjectPage({
           {/* Overview: body copy + sidebar (contributions, tags, themes) */}
           <ProjectOverview project={project} />
 
+          {/* Showcase: screenshots, features, links */}
+          <ProjectShowcase project={project} />
+
           {/* Process: 4-column step breakdown */}
-          <ProcessSection steps={project.processSteps} />
+          {/* <ProcessSection steps={project.processSteps} /> */}
 
           {/* Challenges & Learnings: two-column split */}
-          <LearningsSection
+          {/* <LearningsSection
             challenges={project.challenges}
             learnings={project.learnings}
-          />
+          /> */}
 
           {/* Outcomes: impact statistics */}
-          <OutcomesSection outcomes={project.outcomes} />
+          {/* <OutcomesSection outcomes={project.outcomes} /> */}
 
           {/* Next project teaser */}
-          <NextProjectSection next={project.nextProject} />
+          {/* <NextProjectSection next={project.nextProject} /> */}
         </ScrollRevealWrapper>
       </main>
 

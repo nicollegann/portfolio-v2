@@ -28,7 +28,7 @@ export const projects: Project[] = [
       "A centralised web platform for discovering and managing volunteer opportunities across Singapore — technology in service of community.",
     tags: ["Java", "React", "Ant Design"],
     featured: true,
-    githubUrl: "https://github.com/nicollegann",
+    githubUrl: "https://github.com/nicollegann/HelpLah-NUSISS-SWE5006",
   },
   {
     slug: "portfolio",
@@ -46,6 +46,7 @@ export const projects: Project[] = [
     description:
       "A tutoring management system that simplifies administrative tasks for admins and tutors alike.",
     tags: ["React", "Material UI", "Firebase"],
+    githubUrl: "https://github.com/nicollegann/Orbital",
   },
   {
     slug: "tutor-manager-v2",
@@ -54,6 +55,7 @@ export const projects: Project[] = [
     description:
       "An evolved platform providing a common ground for tutors and students to manage academic life seamlessly.",
     tags: ["Django", "JavaScript", "Bootstrap"],
+    githubUrl: "https://github.com/nicollegann/cs50-capstone",
   },
   {
     slug: "harmonia",
@@ -62,6 +64,7 @@ export const projects: Project[] = [
     description:
       "A desktop application helping students orchestrate their academic and non-academic tasks with clarity.",
     tags: ["Java", "JavaFX"],
+    githubUrl: "https://github.com/nicollegann/tp",
   }
 ];
 
@@ -150,7 +153,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
   helplah: {
     // ── Base fields (mirrors projects array) ──
     slug:        "helplah",
-    number:      "No. 005",
+    number:      "No. 001",
     title:       "HelpLah",
     description: "A centralised web platform for discovering and managing volunteer opportunities across Singapore.",
     tags:        ["Java", "Spring Boot", "React", "Ant Design", "REST API", "MySQL"],
@@ -159,14 +162,14 @@ export const projectDetails: Record<string, ProjectDetail> = {
 
     // ── Detail-page fields ──
     category: "Community Technology",
-    year:     "2022",
+    year:     "2025",
     type:     "Full-Stack Web Application",
-    scope:    "Team Project, NUS",
+    scope:    "Team Project, NUS-ISS",
 
     overviewParagraphs: [
       "Singapore has a vibrant volunteer community, but finding the right opportunity often meant trawling through scattered social media posts, charity websites, and word of mouth. There was no single, reliable place to discover, filter, and apply for volunteering roles.",
       "HelpLah was built to change that — a unified digital platform where charities and non-profits can list opportunities, and volunteers can browse, bookmark, and apply with ease.",
-      "The platform supports both sides of the equation: administrators from organisations can manage listings and track applications, while volunteers get a clean, searchable directory tailored to their availability, skills, and interests.",
+      "The platform facilitates both sides of the volunteering equation: enabling users to browse and sign up for events, while equipping event organisers with tools to create, manage and track those events."
     ],
     pullQuote:
       "Technology should lower the barrier to doing good — not raise it.",
@@ -181,6 +184,50 @@ export const projectDetails: Record<string, ProjectDetail> = {
     ],
 
     themes: ["Social Good", "Civic Tech", "Community"],
+
+    screenshotUrl:     "/images/projects/helplah-screenshot.png",
+    screenshotCaption: "HelpLah — Manage User Accounts page",
+
+    features: [
+      {
+        title: "Role-Based Access Control",
+        description:
+          "Role-based registration and login allow volunteers and organisers to securely access features tailored to their responsibilities to create a more personalised and streamlined experience.",
+      },
+      {
+        title: "Volunteer Event Discovery",
+        description:
+          "Users can browse available volunteering opportunities, explore event details, and sign up directly through the platform with minimal friction.",
+      },
+      {
+        title: "Event Management for Organisers",
+        description:
+          "Organisers can create, edit, and manage volunteer events through a dedicated dashboard, making it easier to coordinate activities and oversee participation.",
+      },
+      {
+        title: "Volunteer Tracking & Coordination",
+        description:
+          "Track volunteer sign-ups and participation in real time, helping organisers manage attendance and maintain better oversight of event operations.",
+      },
+      {
+        title: "Real-Time Notifications",
+        description:
+          "Integrated notifications keep users informed about important updates, including event registrations, changes, and organiser announcements.",
+      },
+    ],
+ 
+    additionalLinks: [
+      {
+        label: "GitHub Repository",
+        url:   "https://github.com/nicollegann/HelpLah-NUSISS-SWE5006",
+        note:  "Source",
+      },
+      {
+        label: "Slides",
+        url:   "https://drive.google.com/file/d/15I0r8e46du3tYa0A_1ILRsTIe48n9mGp/view",
+        note:  "Presentation",
+      },
+    ],
 
     processSteps: [
       {
@@ -247,19 +294,7 @@ export const projectDetails: Record<string, ProjectDetail> = {
 
     outcomes: [
       {
-        value: "40+",
-        label: "Organisations onboarded",
-        description:
-          "Non-profits and charities from across Singapore able to list and manage opportunities through a single interface.",
-      },
-      {
-        value: "200+",
-        label: "Volunteer listings",
-        description:
-          "Active opportunities browseable across education, environment, elderly care, and community categories.",
-      },
-      {
-        value: "A+",
+        value: "A-",
         label: "Module grade achieved",
         description:
           "Recognised for technical depth, code quality, and the social relevance of the platform's real-world application.",

@@ -114,6 +114,21 @@ export interface ProjectDetail extends Project {
   /** Thematic tags (e.g. "Social Good", "Civic Tech") */
   themes: string[];
 
+  /** Showcase section */
+  screenshotUrl?:     string;
+  screenshotCaption?: string;
+ 
+  features?: Array<{
+    title:       string;
+    description: string;
+  }>;
+ 
+  additionalLinks?: Array<{
+    label: string;
+    url:   string;
+    note?: string;   // e.g. "Source", "Live", "Docs"
+  }>;
+
   /** Steps in the project process */
   processSteps: ProcessStep[];
 

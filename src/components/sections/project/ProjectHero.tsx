@@ -13,6 +13,7 @@
 
 import Link from "next/link";
 import type { ProjectDetail } from "@/lib/types";
+import { FaGithub } from "react-icons/fa";
 
 interface ProjectHeroProps {
   project: ProjectDetail;
@@ -66,18 +67,18 @@ export default function ProjectHero({ project }: ProjectHeroProps) {
 
           {/* Metadata table */}
           <div className="animate-fade-up animate-delay-700">
-            <div className="font-mono text-[0.58rem] tracking-widest2 uppercase text-gold mb-5 pb-3 border-b border-hairline border-border-light">
+            <div className="font-mono text-xs tracking-widest2 uppercase text-gold mb-3 py-3 pl-3">
               Project Details
             </div>
             {metaRows.map(({ key, val }) => (
               <div
                 key={key}
-                className="flex justify-between items-baseline py-2.5 border-b border-hairline border-border-light last:border-0"
+                className="flex justify-between items-baseline py-2.5 border-b border-hairline border-border-light"
               >
-                <span className="font-mono text-[0.58rem] tracking-[0.12em] uppercase text-ink-light">
+                <span className="font-mono text-[0.58rem] tracking-[0.12em] uppercase text-ink-light pl-2">
                   {key}
                 </span>
-                <span className="font-body text-[0.95rem] text-ink">
+                <span className="font-body text-[0.95rem] text-ink pr-2">
                   {val}
                 </span>
               </div>
@@ -101,8 +102,9 @@ export default function ProjectHero({ project }: ProjectHeroProps) {
                 href={githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-mono text-[0.62rem] tracking-widest2 uppercase text-ink border border-hairline border-border px-7 py-3 no-underline transition-[border-color] duration-200 hover:border-ink"
+                className="font-mono text-[0.62rem] tracking-widest2 uppercase text-ink border border-hairline border-border px-7 py-3 no-underline transition-[border-color] duration-200 hover:border-ink inline-flex items-center gap-2"
               >
+                <FaGithub className="text-sm" />
                 GitHub →
               </a>
             )}
