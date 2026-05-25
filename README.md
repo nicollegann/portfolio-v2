@@ -2,6 +2,8 @@
 
 Editorial magazine-style personal portfolio built with **Next.js 14** (App Router) and **Tailwind CSS**.
 
+Link: https://nicollegan-portfolio-v2.vercel.app/
+
 ---
 
 ## Getting started
@@ -118,10 +120,13 @@ No other files need to change.
 
 ## Deployment
 
-The site is ready to deploy to [Vercel](https://vercel.com) with zero configuration:
+The site is deployed to [Vercel](https://vercel.com), which is optimised for the full Next.js feature set.
 
 ```bash
 npx vercel
 ```
 
-Or connect the GitHub repo in the Vercel dashboard for automatic deploys on push.
+---
+This portfolio site is an evolved version from my original site, and is co-built and designed with Claude.
+
+Visit the OG portfolio site here: https://portfolio-nicollegann.vercel.app/
