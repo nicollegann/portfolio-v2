@@ -150,6 +150,7 @@ export const heroStats: Stat[] = [
 
 export const projectDetails: Record<string, ProjectDetail> = {
 
+  // HELPLAH PROJECT
   helplah: {
     // ── Base fields (mirrors projects array) ──
     slug:        "helplah",
@@ -228,124 +229,330 @@ export const projectDetails: Record<string, ProjectDetail> = {
         note:  "Presentation",
       },
     ],
+  },
 
-    processSteps: [
+  // PORTFOLIO V1 PROJECT
+  portfolio: {
+    slug:        "portfolio",
+    number:      "No. 002",
+    title:       "Portfolio v1",
+    description: "A personal space to share my projects — designed and built from scratch.",
+    tags:        ["Next.js", "Tailwind CSS"],
+    liveUrl:     "https://portfolio-nicollegann.vercel.app",
+
+    // ── Detail-page fields ──
+    category: "Personal Project",
+    year:     "2021",
+    type:     "Static Website",
+    scope:    "Solo Project",
+
+    overviewParagraphs: [
+      "Every developer reaches a point where they want a space that's entirely their own — not a LinkedIn profile, not a GitHub readme, but something that actually reflects how they think and what they can build. This portfolio was that space for me.",
+      "Designed and built from scratch, it was my first serious attempt at taking a project from blank canvas to live deployment. The goal was simple: somewhere to showcase my work and give people a sense of who I am as a developer.",
+      "It has since been replaced by the version you're looking at now, but it holds a special place as the project where a lot of things clicked for the first time.",
+    ],
+    pullQuote: "Every developer deserves a corner of the internet that's entirely their own.",
+
+    contributions: [
+      "End-to-end design & development",
+      "Page layout and information architecture",
+      "Project showcase section",
+      "Responsive styling with Tailwind CSS",
+      "Deployment via Vercel",
+    ],
+
+    themes: ["Personal Branding", "Web Development", "Learning in Public"],
+
+    screenshotUrl:     "/images/projects/portfolio-resized.png",
+    screenshotCaption: "Portfolio v1 — project showcase page",
+
+    features: [
       {
-        number: "01",
-        title: "Research & Scoping",
+        title: "Project Showcase",
         description:
-          "Interviewed volunteers and charity admins to map pain points. Defined core user journeys for both sides of the platform.",
+          "A curated grid of projects with descriptions and links — the core of the site, designed to give visitors a quick read of the work without overwhelming them.",
       },
       {
-        number: "02",
-        title: "Architecture Design",
+        title: "About Section",
         description:
-          "Designed a RESTful Java backend with clearly separated concerns — services, repositories, and controllers — alongside a component-driven React frontend.",
+          "A short introduction covering my background, interests, and the technologies I work with — written to feel personal rather than like a resume.",
       },
       {
-        number: "03",
-        title: "Iterative Build",
+        title: "Responsive Layout",
         description:
-          "Shipped in two-week sprints. Built the listings directory first, then layered in user accounts, applications, and admin dashboards progressively.",
+          "Fully responsive across screen sizes, built with Tailwind CSS utility classes for a consistent experience on both desktop and mobile.",
       },
       {
-        number: "04",
-        title: "Testing & Polish",
+        title: "Live Deployment",
         description:
-          "Conducted usability testing with real volunteers. Refined the search and filter UX, improved mobile responsiveness, and hardened API endpoints.",
+          "Deployed on Vercel with automatic builds on every push — my first time taking a project from local development to a live public URL.",
       },
     ],
 
-    challenges: [
+    additionalLinks: [
       {
-        number: "01",
-        lead: "Dual user model complexity.",
-        body: "Supporting two distinct user types — volunteers and org admins — with different permissions, dashboards, and workflows within a single codebase required careful API design and frontend routing strategy.",
-      },
-      {
-        number: "02",
-        lead: "Search relevance.",
-        body: "Building a search and filter system that was actually useful meant going beyond simple keyword matching — we factored in location proximity, availability windows, and skill alignment.",
-      },
-      {
-        number: "03",
-        lead: "State management at scale.",
-        body: "As the React app grew, prop drilling became unwieldy. Restructuring around Context API mid-sprint taught us to plan component boundaries from the start.",
+        label: "Live Site",
+        url:   "https://portfolio-nicollegann.vercel.app",
+        note:  "Live",
       },
     ],
+  },
 
-    learnings: [
-      {
-        number: "01",
-        lead: "Full-stack thinking.",
-        body: "Working across the Java backend and React frontend gave me genuine appreciation for how API contract decisions ripple through the entire product experience.",
-      },
-      {
-        number: "02",
-        lead: "Design for real users.",
-        body: "Testing with actual volunteers mid-build changed our information architecture completely. Real usage patterns rarely match assumptions.",
-      },
-      {
-        number: "03",
-        lead: "Agile in practice.",
-        body: "Shipping iteratively — even imperfect — keeps the team aligned and surfaces integration issues early. Waiting for 'perfect' creates bigger problems downstream.",
-      },
+  // TUTOR MANAGER PROJECT
+  "tutor-manager": {
+    slug:        "tutor-manager",
+    number:      "No. 003",
+    title:       "Tutor Manager",
+    description: "A tutoring management system that simplifies administrative tasks for admins and tutors alike.",
+    tags:        ["React", "Material UI", "Firebase"],
+    githubUrl:   "https://github.com/nicollegann/Orbital",
+
+    // ── Detail-page fields ──
+    category: "Education Technology",
+    year:     "2021",
+    type:     "Web Application",
+    scope:    "Team Project, NUS Orbital",
+
+    overviewParagraphs: [
+      "Running a volunteer tutoring programme involves more coordination than it might seem. Tutors need to log attendance, record observations about their tutees, and schedule lessons — while admins need visibility across all of it. Without a shared system, that coordination happens over spreadsheets, chat messages, and memory.",
+      "Tutor Manager was built to bring all of that into one place. Designed specifically for a volunteer programme mentoring underprivileged youths through weekly academic sessions and well-being activities, the platform gives tutors and admins a common ground to manage the programme without the administrative overhead.",
+      "This project was built as part of NUS Orbital — a self-directed summer programme where teams propose, design, and ship a real product from scratch.",
+    ],
+    pullQuote: "Good tools let volunteers focus on the people they're there to help, not the paperwork.",
+
+    contributions: [
+      "Frontend development (React)",
+      "UI component design with Material UI",
+      "Attendance tracking module",
+      "Tutee observation recording",
+      "Firebase integration & data modelling",
+      "Lesson scheduling interface",
     ],
 
-    outcomes: [
+    themes: ["Education", "Social Good", "Volunteer Management"],
+
+    screenshotUrl:     "/images/projects/tutormanager-attendance.png",
+    screenshotCaption: "Tutor Manager — Attendance View",
+
+    features: [
       {
-        value: "A-",
-        label: "Module grade achieved",
+        title: "Attendance Taking",
         description:
-          "Recognised for technical depth, code quality, and the social relevance of the platform's real-world application.",
+          "Tutors can log attendance for each session directly through the platform, giving admins a real-time record of participation across the programme.",
+      },
+      {
+        title: "Tutee Observation Records",
+        description:
+          "After each session, tutors can record structured observations about their tutees' progress and well-being — building a longitudinal picture that helps the programme adapt over time.",
+      },
+      {
+        title: "Feedback to Admins",
+        description:
+          "A dedicated feedback channel lets tutors surface concerns or flag issues directly to the admin team, keeping communication organised and on-record.",
+      },
+      {
+        title: "Lesson Scheduling",
+        description:
+          "Admins and tutors can coordinate and manage lesson schedules through the platform, reducing the back-and-forth that typically happens over chat.",
+      },
+      {
+        title: "Role-Based Access",
+        description:
+          "Separate views and permissions for tutors and admins ensure each user sees exactly what they need — no more, no less.",
       },
     ],
 
-    nextProject: {
-      slug:        "harmonia",
-      title:       "Harmonia",
-      subtitle:    "Desktop App",
-      description: "A desktop application helping students orchestrate their academic and non-academic life with clarity and calm.",
-      tags:        ["Java", "JavaFX", "Desktop"],
-    },
+    additionalLinks: [
+      {
+        label: "Live View",
+        url:   "https://tutor-manager.vercel.app",
+        note:  "Live",
+      },
+      {
+        label: "GitHub Repository",
+        url:   "https://github.com/nicollegann/Orbital",
+        note:  "Source",
+      },
+      {
+        label: "Documentation",
+        url:   "https://drive.google.com/file/d/16-oovXs7tlgv-Ew772iiMdS5yNoerJqV/view",
+        note:  "Documentation",
+      },
+      {
+        label: "NUS Orbital",
+        url:   "https://orbital.comp.nus.edu.sg/",
+        note:  "Programme",
+      },
+    ],
+  },
+
+  // TUTOR MANAGER V2 PROJECT
+  "tutor-manager-v2": {
+    slug:        "tutor-manager-v2",
+    number:      "No. 004",
+    title:       "Tutor Manager v2",
+    description: "An evolved platform providing a common ground for tutors and students to manage academic life seamlessly.",
+    tags:        ["Django", "JavaScript", "Bootstrap"],
+    githubUrl:   "https://github.com/nicollegann/cs50-capstone",
+
+    // ── Detail-page fields ──
+    category: "Education Technology",
+    year:     "2022",
+    type:     "Web Application",
+    scope:    "Solo Project, CS50W Capstone",
+
+    overviewParagraphs: [
+      "After building the original Tutor Manager in React and Firebase, the natural next question was: could I build the same thing with a completely different stack? Tutor Manager v2 was the answer — a deliberate exercise in learning Django and server-side rendering by solving a problem I already understood well.",
+      "The core purpose remains similar: a shared platform for tutors and students to manage lesson records and scheduling. But the scope expanded to include tutor search and a rating system, making it feel less like an internal admin tool and more like a self-service platform.",
+      "This project was submitted as the capstone for Harvard's CS50 Web Programming with Python and JavaScript course.",
+    ],
+    pullQuote: "The best way to learn a new stack is to build something you've already built before.",
+
+    contributions: [
+      "Full-stack development (solo)",
+      "Django backend & data modelling",
+      "JavaScript frontend interactions",
+      "Tutor search & filtering",
+      "Lesson scheduling system",
+      "Rating & feedback module",
+    ],
+
+    themes: ["Education", "Learning in Public", "Full-Stack Development"],
+
+    screenshotUrl:     "/images/projects/tutorManagerV2-screenshot.png",
+    screenshotCaption: "Tutor Manager v2 — Search Tutors view",
+
+    features: [
+      {
+        title: "Tutor Search",
+        description:
+          "Students can search and browse available tutors, making it easy to find the right match based on subject or availability.",
+      },
+      {
+        title: "Dashboard",
+        description:
+          "A personalised dashboard gives both tutors and students an at-a-glance view of upcoming lessons, recent activity, and key records.",
+      },
+      {
+        title: "Lesson Scheduling",
+        description:
+          "Tutors and students can coordinate and book lessons directly through the platform, replacing ad-hoc scheduling over messages.",
+      },
+      {
+        title: "Tutor Rating",
+        description:
+          "After sessions, students can rate their tutors — building a feedback loop that helps surface quality and informs future matches.",
+      },
+      {
+        title: "Feedback System",
+        description:
+          "Structured feedback lets both parties communicate about session quality and progress, keeping expectations aligned.",
+      },
+    ],
+
+    additionalLinks: [
+      {
+        label: "GitHub Repository",
+        url:   "https://github.com/nicollegann/cs50-capstone",
+        note:  "Source",
+      },
+      {
+        label: "Video Demo",
+        url:   "https://www.youtube.com/watch?v=_fq8m7gZAbU&ab_channel=NicolleGan",
+        note:  "Demo",
+      },
+      {
+        label: "CS50W",
+        url:   "https://cs50.harvard.edu/web/",
+        note:  "Course",
+      },
+    ],
   },
 
   harmonia: {
     slug:        "harmonia",
-    number:      "No. 004",
+    number:      "No. 005",
     title:       "Harmonia",
     description: "A desktop application helping students orchestrate their academic and non-academic tasks with clarity.",
     tags:        ["Java", "JavaFX"],
-    category:    "Productivity",
-    year:        "2022",
-    type:        "Desktop Application",
-    scope:       "Team Project, NUS",
+    githubUrl:   "https://github.com/nicollegann/tp",
+
+    // ── Detail-page fields ──
+    category: "Productivity",
+    year:     "2022",
+    type:     "Desktop Application",
+    scope:    "Team Project, NUS",
+
     overviewParagraphs: [
-      "University students juggle lectures, assignments, CCAs, and personal commitments — often across a mess of spreadsheets, sticky notes, and chat reminders. Harmonia was designed to bring all of it into one calm, organised space.",
-      "Built in Java with a JavaFX UI, Harmonia lets students log tasks, set deadlines, and track progress — with enough structure to be genuinely useful without being overwhelming.",
+      "Most task managers are built around the mouse — menus, buttons, drag-and-drop. That works fine until you're a fast typist who finds the keyboard faster for everything else. Harmonia flips that assumption: a task manager where the CLI is the primary interface, not an afterthought.",
+      "Built for students managing the full weight of academic life — assignments, deadlines, CCAs, and everything in between — Harmonia lets you log, update, and query tasks without ever reaching for the mouse. A JavaFX GUI sits alongside the CLI, giving you visual feedback without slowing you down.",
+      "This was a brown-field team project, meaning we inherited an existing codebase and extended it significantly — learning to navigate, refactor, and build on someone else's code rather than starting from a blank slate.",
     ],
-    pullQuote: "Clarity is a feature, not a nice-to-have.",
-    contributions: ["Core task management module", "UI layout & JavaFX styling", "Deadline reminder system"],
-    themes: ["Productivity", "Student Life"],
-    processSteps: [
-      { number: "01", title: "Requirements", description: "Surveyed NUS students on their productivity pain points and existing tool habits." },
-      { number: "02", title: "Design", description: "Wireframed the task management interface, prioritising a calm, uncluttered layout." },
-      { number: "03", title: "Build", description: "Implemented the Java backend and JavaFX UI with OOP principles and clean architecture." },
-      { number: "04", title: "Testing", description: "Unit tested core logic and ran usability sessions to refine the interaction model." },
+    pullQuote: "For the keyboard-first student, speed is a feature.",
+
+    contributions: [
+      "Core task management commands",
+      "CLI parsing & command architecture",
+      "JavaFX UI layout & styling",
+      "Deadline & priority tracking",
+      "Brown-field codebase navigation & refactoring",
+      "User guide documentation",
     ],
-    challenges: [
-      { number: "01", lead: "JavaFX layout complexity.", body: "Achieving a polished UI with JavaFX required significant effort — the framework's styling system is verbose and has limited community resources compared to web tooling." },
+
+    themes: ["Productivity", "Student Life", "CLI Tools"],
+
+    screenshotUrl:     "/images/projects/harmonia-screenshot.png",
+    screenshotCaption: "Harmonia — task management via CLI with GUI feedback",
+
+    features: [
+      {
+        title: "CLI-First Task Management",
+        description:
+          "All core actions — adding, editing, deleting, and querying tasks — are driven by typed commands, optimised for users who prefer the keyboard over the mouse.",
+      },
+      {
+        title: "Graphical User Interface",
+        description:
+          "A JavaFX GUI displays task lists and status in real time alongside the CLI, giving users the speed of a command line with the clarity of a visual layout.",
+      },
+      {
+        title: "Academic Task Tracking",
+        description:
+          "Designed around student workflows, Harmonia supports tracking assignments, deadlines, and non-academic commitments in a single unified list.",
+      },
+      {
+        title: "Deadline & Priority Management",
+        description:
+          "Tasks can be tagged with deadlines and priority levels, making it easy to surface what needs attention first without manual sorting.",
+      },
+      {
+        title: "Fast Command Parsing",
+        description:
+          "Concise command syntax means frequent actions require minimal keystrokes — the faster you type, the faster Harmonia works.",
+      },
     ],
-    learnings: [
-      { number: "01", lead: "OOP in practice.", body: "Building a non-trivial desktop app deepened my appreciation for clean class hierarchies and the value of separation of concerns." },
+
+    additionalLinks: [
+      {
+        label: "GitHub Repository",
+        url:   "https://github.com/nicollegann/tp",
+        note:  "Source",
+      },
+      {
+        label: "Download JAR",
+        url:   "https://github.com/AY2122S2-CS2103T-T09-1/tp/releases",
+        note:  "Program",
+      },
+      {
+        label: "User Guide",
+        url:   "https://ay2122s2-cs2103t-t09-1.github.io/tp/UserGuide.html",
+        note:  "Documentation",
+      },
+      {
+        label: "Developer Guide",
+        url:   "https://ay2122s2-cs2103t-t09-1.github.io/tp/DeveloperGuide.html",
+        note:  "Documentation",
+      }
     ],
-    outcomes: [
-      { value: "A", label: "Module grade", description: "Recognised for clean code and thoughtful UX." },
-    ],
-    nextProject: {
-      slug: "helplah", title: "HelpLah", subtitle: "Community Platform",
-      description: "A centralised platform for volunteer opportunities across Singapore.",
-      tags: ["Java", "React", "Ant Design"],
-    },
   },
 };

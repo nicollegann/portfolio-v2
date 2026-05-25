@@ -130,19 +130,19 @@ export interface ProjectDetail extends Project {
   }>;
 
   /** Steps in the project process */
-  processSteps: ProcessStep[];
+  processSteps?: ProcessStep[];
 
   /** Challenges encountered */
-  challenges: LearningItem[];
+  challenges?: LearningItem[];
 
   /** Learnings / takeaways */
-  learnings: LearningItem[];
+  learnings?: LearningItem[];
 
   /** Impact statistics shown in the Outcomes section */
-  outcomes: Stat[];
+  outcomes?: Stat[];
 
   /** The next project to link to at the bottom of the page */
-  nextProject: {
+  nextProject?: {
     slug: string;
     title: string;
     subtitle: string;
