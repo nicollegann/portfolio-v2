@@ -21,41 +21,8 @@ import type { Project, Certification, Stat, ProjectDetail } from "./types";
 
 export const projects: Project[] = [
   {
-    slug: "portfolio",
-    number: "No. 001",
-    title: "This Portfolio",
-    description:
-      "A personal space to share my story — designed and built from scratch as a labour of love and learning.",
-    tags: ["Next.js", "Tailwind CSS"],
-    liveUrl: "https://portfolio-nicollegann.vercel.app",
-  },
-  {
-    slug: "tutor-manager",
-    number: "No. 002",
-    title: "Tutor Manager",
-    description:
-      "A tutoring management system that simplifies administrative tasks for admins and tutors alike.",
-    tags: ["React", "Material UI", "Firebase"],
-  },
-  {
-    slug: "tutor-manager-v2",
-    number: "No. 003",
-    title: "Tutor Manager v2",
-    description:
-      "An evolved platform providing a common ground for tutors and students to manage academic life seamlessly.",
-    tags: ["Django", "JavaScript", "Bootstrap"],
-  },
-  {
-    slug: "harmonia",
-    number: "No. 004",
-    title: "Harmonia",
-    description:
-      "A desktop application helping students orchestrate their academic and non-academic tasks with clarity.",
-    tags: ["Java", "JavaFX"],
-  },
-  {
     slug: "helplah",
-    number: "No. 005",
+    number: "No. 001",
     title: "HelpLah",
     description:
       "A centralised web platform for discovering and managing volunteer opportunities across Singapore — technology in service of community.",
@@ -63,11 +30,54 @@ export const projects: Project[] = [
     featured: true,
     githubUrl: "https://github.com/nicollegann",
   },
+  {
+    slug: "portfolio",
+    number: "No. 002",
+    title: "Portfolio v1",
+    description:
+      "A personal space to share my projects — designed and built from scratch. This was the very first version of my portfolio, built in 2021 as a learning project and later replaced by the current version (which you're looking at right now!).",
+    tags: ["Next.js", "Tailwind CSS"],
+    liveUrl: "https://portfolio-nicollegann.vercel.app",
+  },
+  {
+    slug: "tutor-manager",
+    number: "No. 003",
+    title: "Tutor Manager",
+    description:
+      "A tutoring management system that simplifies administrative tasks for admins and tutors alike.",
+    tags: ["React", "Material UI", "Firebase"],
+  },
+  {
+    slug: "tutor-manager-v2",
+    number: "No. 004",
+    title: "Tutor Manager v2",
+    description:
+      "An evolved platform providing a common ground for tutors and students to manage academic life seamlessly.",
+    tags: ["Django", "JavaScript", "Bootstrap"],
+  },
+  {
+    slug: "harmonia",
+    number: "No. 005",
+    title: "Harmonia",
+    description:
+      "A desktop application helping students orchestrate their academic and non-academic tasks with clarity.",
+    tags: ["Java", "JavaFX"],
+  }
 ];
 
 // ─── 2. Certifications ───────────────────────────────────────────────────────
 
 export const certifications: Certification[] = [
+  {
+    name: "Building with the Claude API",
+    organisation: "Anthropic",
+    url: "https://verify.skilljar.com/c/83t7dzdw79mi"
+  },
+  {
+    name: "Claude 101",
+    organisation: "Anthropic",
+    url: "https://verify.skilljar.com/c/minw97r7aaq7"
+  },
   {
     name: "Cloud Native Solutions",
     organisation: "NUS-ISS",
@@ -129,7 +139,7 @@ export const certifications: Certification[] = [
 
 export const heroStats: Stat[] = [
   { value: "5+",  label: "Projects Developed" },
-  { value: "11",  label: "Certifications"   },
+  { value: "13+",  label: "Certifications"   },
   { value: "8+",  label: "Technologies"     },
 ];
 

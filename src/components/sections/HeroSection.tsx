@@ -76,19 +76,16 @@ export default function HeroSection({ stats }: HeroSectionProps) {
             &ldquo;Hoping to create an impact on the community — and the world —
             through technology.&rdquo;
           </blockquote>
-          <cite className="not-italic font-mono text-[0.6rem] tracking-[0.15em] uppercase text-ink-light">
-            — Nicolle Gan
-          </cite>
         </div>
 
         {/* Stat row */}
-        <div className="animate-fade-up animate-delay-1300 flex gap-12 mt-12 pt-8 border-t border-hairline border-border">
+        <div className="animate-fade-up animate-delay-1300 flex gap-12 mt-12 py-6 border-t border-hairline border-border">
           {stats.map((stat) => (
-            <div key={stat.label}>
-              <span className="font-display text-[2.4rem] font-bold text-ink leading-none block">
+            <div key={stat.label} className="pl-6">
+              <span className="pb-2 font-display text-4xl font-bold text-ink leading-none block">
                 {stat.value}
               </span>
-              <span className="font-mono text-[0.58rem] tracking-[0.15em] uppercase text-ink-light block mt-1">
+              <span className="font-mono text-xs tracking-[0.15em] uppercase text-ink-light block mt-1">
                 {stat.label}
               </span>
             </div>
@@ -97,10 +94,10 @@ export default function HeroSection({ stats }: HeroSectionProps) {
 
         {/* Vertical edition marker — bottom-right, rotated */}
         <span
-          className="animate-fade-up animate-delay-1500 absolute bottom-12 right-16 writing-vertical font-mono text-[0.55rem] tracking-widest3 uppercase text-border"
+          className="animate-fade-up animate-delay-1500 absolute bottom-12 right-8 writing-vertical font-mono text-[0.55rem] tracking-widest3 uppercase text-border"
           aria-hidden="true"
         >
-          Portfolio · 2025 · Edition One
+          Portfolio · 2026 · Edition Two
         </span>
       </div>
     </section>

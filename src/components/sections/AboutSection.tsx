@@ -40,7 +40,7 @@ export default function AboutSection() {
         </div>
 
         {/* Sidebar heading */}
-        <div className="font-display text-[0.85rem] font-semibold tracking-widest3 uppercase text-ink mb-8 pb-4 border-b border-hairline border-border">
+        <div className="mt-4 mb-8 pt-4 pl-2 font-display text-[1.35rem] font-semibold tracking-widest3 uppercase text-ink border-b border-hairline border-border">
           Technologies
         </div>
 
@@ -65,22 +65,22 @@ export default function AboutSection() {
         <h2 className="reveal font-display text-[2.8rem] font-normal leading-snug text-ink mb-6">
           A builder, a learner,
           <br />
-          an <em className="italic text-rust not-italic">innovator.</em>
+          an <em className="italic text-rust">innovator.</em>
         </h2>
 
-        <p className="reveal font-body text-[1.1rem] font-light text-ink-mid leading-[1.85] max-w-[54ch] mb-5">
-          Hey there — I&apos;m Nicolle Gan (yes, with double Ls!). I&apos;m a
+        <p className="reveal font-body text-[1.1rem] font-light text-ink-mid leading-[1.85] max-w-[70ch] text-justify mb-5">
+          Hey there — I&apos;m Nicolle (yes, with double Ls!). I&apos;m a
           Computer Science graduate from the National University of Singapore
           with a passion for crafting meaningful digital experiences.
         </p>
 
-        <p className="reveal font-body text-[1.1rem] font-light text-ink-mid leading-[1.85] max-w-[54ch] mb-5">
+        <p className="reveal font-body text-[1.1rem] font-light text-ink-mid leading-[1.85] max-w-[70ch] text-justify mb-5">
           I believe that great technology isn&apos;t just functional — it&apos;s
           thoughtful. I bring that perspective to every project, combining
           technical rigour with an eye for what actually matters to people.
         </p>
 
-        <p className="reveal font-body text-[1.1rem] font-light text-ink-mid leading-[1.85] max-w-[54ch] mb-5">
+        <p className="reveal font-body text-[1.1rem] font-light text-ink-mid leading-[1.85] max-w-[70ch] text-justify mb-5">
           My current interests include cloud technologies, cybersecurity and AI. 
         </p>
 
