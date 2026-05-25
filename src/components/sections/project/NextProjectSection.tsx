@@ -14,6 +14,8 @@ interface NextProjectSectionProps {
 }
 
 export default function NextProjectSection({ next }: NextProjectSectionProps) {
+  if (!next) return null;  // Guard clause: if no next project, render nothing
+
   return (
     <Link
       href={`/projects/${next.slug}`}
